@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.7.3] - 2026-12-15
+
+### Changed
+- Picks up game-common 1.26.1: the French hint text of the grid puzzles fits
+  on the status line.
+
 ## [1.7.2] - 2026-12-09
 
 ### Changed
